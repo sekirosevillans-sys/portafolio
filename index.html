@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jesus Sevillano | Full-Stack & Web Design Portfolio</title>
+    <meta name="description" content="Portafolio profesional de desarrollo backend, base de datos, diseño web avanzado (Photoshop, Illustrator) y optimización SEO.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grain"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <nav>
+        <div class="logo">J_SEVILLANO</div>
+        <div class="nav-links">
+            <a href="#about">Sobre Mí</a>
+            <a href="#experience">Experiencia</a>
+            <a href="#projects">Proyectos</a>
+            <a href="#contact" class="btn-outline">Contacto</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 1. Hero Section con Identidad Clara y Redes Relevantes -->
+        <section class="hero" id="home">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <p class="subtitle reveal-text">Full-Stack Developer & UI/UX Designer</p>
+                    <h1 class="reveal-text">
+                        <span class="editorial">Hola, soy</span><br>
+                        <span class="cyber">Jesus Sevillano.</span>
+                    </h1>
+                    <p class="hero-desc reveal-text">
+                        Fusiono la concepción visual avanzada (Photoshop/Illustrator) con arquitecturas backend sólidas y bases de datos escalables.
+                    </p>
+                    
+                    <div class="hero-actions reveal-text">
+                        <a href="CV_JesusSevillano.pdf" download class="btn-primary hover-target">📄 Descargar CV</a>
+                        <a href="https://github.com/jesus-sevillano" target="_blank" class="btn-social hover-target">GitHub</a>
+                        <a href="https://linkedin.com/in/jesus-sevillano" target="_blank" class="btn-social hover-target">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal-text">
+                    <!-- Placeholder de foto artística -->
+                    <div class="profile-frame">
+                        <img src="https://images.unsplash.com/photo-1555952517-2e8af104f7f4?auto=format&fit=crop&q=80&w=400" alt="Retrato Profesional" class="profile-pic">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Sobre Mí (Storytelling técnico) -->
+        <section class="about" id="about">
+            <h2 class="section-title">01 // Sobre Mí</h2>
+            <div class="about-content reveal-text">
+                <p class="text-large">
+                    Mi enfoque no es solo escribir código, es crear <span class="editorial">productos memorables</span>.
+                </p>
+                <p class="text-body">
+                    A lo largo de mi carrera, he descubierto que el verdadero valor de un producto digital nace cuando la estética visual y la ingeniería de software operan bajo una misma visión. Mi capacidad para conceptualizar en Photoshop e Illustrator me permite imaginar interfaces únicas, mientras que mi expertise en bases de datos (SQL/NoSQL) y arquitecturas backend (Node/Python) garantiza que esas ideas sean robustas, seguras y escalables en producción.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Experiencia (Antes de Educación) -->
+        <section class="experience" id="experience">
+            <h2 class="section-title right">02 // Experiencia</h2>
+            <div class="timeline reveal-text">
+                <div class="timeline-item hover-target">
+                    <div class="timeline-meta">2024 - Presente</div>
+                    <div class="timeline-content">
+                        <h3>Senior Full-Stack Developer</h3>
+                        <span class="company">TechCorp Inc.</span>
+                        <p>Liderazgo técnico en la migración de microservicios. Diseño de UI systems e implementación de dashboards analíticos hiper-optimizados.</p>
+                    </div>
+                </div>
+                <div class="timeline-item hover-target">
+                    <div class="timeline-meta">2022 - 2024</div>
+                    <div class="timeline-content">
+                        <h3>Frontend Developer & UI Designer</h3>
+                        <span class="company">Creative Agency Studio</span>
+                        <p>Diseño web avanzado y desarrollo de SPAs para marcas internacionales. Creación de mockups en Illustrator y despliegue SEO-first.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Proyectos (Con Tech Stack Específico y Enlaces) -->
+        <section class="projects" id="projects">
+            <h2 class="section-title">03 // Proyectos Reales</h2>
+            <div class="grid-layout">
+                <!-- Proyecto 1 -->
+                <div class="project-card hover-target reveal-text">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800" alt="E-Commerce Dashboard">
+                    </div>
+                    <div class="project-info">
+                        <h3>Nexus Analytics Dashboard</h3>
+                        <p>Plataforma SaaS para análisis de datos masivos. Diseño 100% custom y backend de alto rendimiento.</p>
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Illustrator</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-text">Ver Demo ↗</a>
+                            <a href="#" class="btn-text">Código GitHub ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="project-card hover-target reveal-text">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800" alt="E-Commerce API">
+                    </div>
+                    <div class="project-info">
+                        <h3>Quantum E-Commerce API</h3>
+                        <p>Arquitectura Backend serverless. Procesamiento de pagos seguros y gestión de inventario en tiempo real.</p>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>AWS Lambda</span>
+                            <span>MongoDB</span>
+                            <span>Redis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-text">Doc API ↗</a>
+                            <a href="#" class="btn-text">Código GitHub ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Educación -->
+        <section class="education" id="education">
+            <h2 class="section-title right">04 // Educación</h2>
+            <div class="timeline reveal-text">
+                <div class="timeline-item hover-target">
+                    <div class="timeline-meta">2018 - 2022</div>
+                    <div class="timeline-content">
+                        <h3>Ingeniería de Software</h3>
+                        <span class="company">Universidad Politécnica</span>
+                        <p>Especialización en arquitecturas escalables y seguridad de la información.</p>
+                    </div>
+                </div>
+                <div class="timeline-item hover-target">
+                    <div class="timeline-meta">Certificación</div>
+                    <div class="timeline-content">
+                        <h3>Master in UI/UX Design</h3>
+                        <span class="company">Design Academy</span>
+                        <p>Dominio experto de Adobe Suite, teoría del color y accesibilidad web.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Marquee Residual como cierre visual -->
+        <section class="stack" id="stack">
+            <div class="marquee-container">
+                <div class="marquee">
+                    <span>PHOTOSHOP</span>
+                    <span class="dot">•</span>
+                    <span>ILLUSTRATOR</span>
+                    <span class="dot">•</span>
+                    <span>BACKEND</span>
+                    <span class="dot">•</span>
+                    <span>SQL/NOSQL</span>
+                    <span class="dot">•</span>
+                    <span>SEO AUDIT</span>
+                    <span class="dot">•</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 6. Footer con Email visible y CTA Claro -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="availability-badge">
+                <span class="pulse-dot"></span> Disponible para nuevos proyectos
+            </div>
+            <h2 class="editorial">Construyamos algo <span class="cyber">Increíble</span>.</h2>
+            
+            <div class="contact-info">
+                <p>Mándame un email directamente:</p>
+                <a href="mailto:hola@jesussevillano.com" class="mega-link hover-target">hola@jesussevillano.com</a>
+                <p class="copy-text">(Puedes copiar este email si usas Gmail/Webmail)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Jesus Sevillano. Desarrollado desde cero. <a href="https://jesussevillano.com" target="_blank" style="color:var(--text-secondary); text-decoration:none;">jesussevillano.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
